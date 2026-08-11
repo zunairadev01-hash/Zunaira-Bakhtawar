@@ -79,22 +79,7 @@ RAG, and AI Agents through hands-on projects.
 
 ---
 
-<!-- ======================= CURRENT FOCUS ======================= -->
 
-## 📈 Current Focus
-
-- ✅ Strengthening Python fundamentals
-- 🔄 Learning NumPy and Pandas
-- 🔄 Learning Machine Learning
-- 🔄 Exploring Deep Learning
-- 🔄 Learning NLP
-- 🔄 Exploring Generative AI
-- 🔄 Understanding LLMs
-- 🔄 Learning RAG
-- 🔄 Exploring AI Agents
-- 🚀 Building real-world AI applications
-
----
 
 <!-- ======================= PROJECTS ======================= -->
 
