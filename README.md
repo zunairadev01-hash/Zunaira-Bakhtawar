@@ -109,7 +109,7 @@ user queries and generate intelligent responses.
 
 `Python` `LLM` `API` `AI`
 
-🔗 [View Project](https://github.com/YOUR_USERNAME/ai-chatbot)
+
 
 ---
 
@@ -122,7 +122,7 @@ into appropriate folders based on their file types.
 
 `Python` `Automation` `File Handling`
 
-🔗 [View Project](https://github.com/YOUR_USERNAME/smart-file-organizer)
+
 
 ---
 
@@ -135,7 +135,7 @@ using an external API and presents it through a user-friendly interface.
 
 `Python` `API` `Streamlit`
 
-🔗 [View Project](https://github.com/YOUR_USERNAME/weather-dashboard)
+
 
 ---
 
@@ -148,7 +148,7 @@ model training, prediction, and evaluation.
 
 `Python` `Pandas` `Scikit-learn` `Machine Learning`
 
-🔗 [View Project](https://github.com/YOUR_USERNAME/ml-project)
+
 
 ---
 
@@ -171,19 +171,6 @@ model training, prediction, and evaluation.
 
 ---
 
-<!-- ======================= GITHUB STATS ======================= -->
-
-
-
----
-
-<!-- ======================= GITHUB STREAK ======================= -->
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&hide_border=true)
-
----
 
 <!-- ======================= ROADMAP ======================= -->
 
@@ -255,27 +242,4 @@ model training, prediction, and evaluation.
 
 ---
 
-<!-- ======================= CURRENTLY LEARNING ======================= -->
 
-## 🌱 Currently Learning
-
-```text
-Python
-  ↓
-NumPy & Pandas
-  ↓
-Machine Learning
-  ↓
-Deep Learning
-  ↓
-NLP
-  ↓
-Generative AI
-  ↓
-LLMs
-  ↓
-RAG
-  ↓
-AI Agents
-  ↓
-Deployment
