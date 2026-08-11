@@ -120,21 +120,6 @@ using an external API and presents it through a user-friendly interface.
 
 `Python` `API` `Streamlit`
 
-
-
----
-
-### 📊 Machine Learning Project
-
-A machine learning application focused on data preprocessing,
-model training, prediction, and evaluation.
-
-**Technologies:**
-
-`Python` `Pandas` `Scikit-learn` `Machine Learning`
-
-
-
 ---
 
 <!-- ======================= PROJECT TABLE ======================= -->
@@ -153,77 +138,6 @@ model training, prediction, and evaluation.
 | 🌐 Weather Dashboard | Fetches real-time weather data | Python / API |
 | 🔲 QR Generator | Generates QR codes | Python |
 | ⌨️ Typing Speed Test | Measures typing speed and accuracy | Python |
-
----
-
-
-<!-- ======================= ROADMAP ======================= -->
-
-## 🗺️ My AI/ML Learning Roadmap
-
-### 🐍 Python
-
-- [x] Python Fundamentals
-- [x] Variables & Data Types
-- [x] Conditional Statements
-- [x] Loops
-- [x] Functions
-- [x] Lists, Tuples & Sets
-- [x] Dictionaries
-- [x] File Handling
-- [x] Exception Handling
-- [ ] Advanced Python
-- [ ] Object-Oriented Programming
-
-### 📊 Data
-
-- [ ] NumPy
-- [ ] Pandas
-- [ ] Data Cleaning
-- [ ] Data Visualization
-- [ ] Exploratory Data Analysis
-
-### 🤖 Machine Learning
-
-- [ ] Supervised Learning
-- [ ] Unsupervised Learning
-- [ ] Regression
-- [ ] Classification
-- [ ] Clustering
-- [ ] Feature Engineering
-- [ ] Model Evaluation
-- [ ] Hyperparameter Tuning
-
-### 🧠 Deep Learning
-
-- [ ] Neural Networks
-- [ ] Backpropagation
-- [ ] PyTorch
-- [ ] CNNs
-- [ ] RNNs
-- [ ] Transformers
-
-### ✨ Generative AI
-
-- [ ] LLM Fundamentals
-- [ ] Prompt Engineering
-- [ ] Tokenization
-- [ ] Embeddings
-- [ ] Vector Databases
-- [ ] RAG
-- [ ] Function Calling
-- [ ] Tool Use
-- [ ] AI Agents
-
-### 🚀 Deployment
-
-- [ ] FastAPI
-- [ ] Docker
-- [ ] REST APIs
-- [ ] Testing
-- [ ] CI/CD
-- [ ] Cloud Deployment
-- [ ] Monitoring
 
 ---
 
